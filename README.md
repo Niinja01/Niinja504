@@ -1,23 +1,22 @@
-# NIINJA504 | LUIS DAVID DOMÍNGUEZ
+### Desarrollador de Software | Desarrollo Full Stack
 
-### Junior Software Developer | Full Stack Development
+Perfil enfocado en el desarrollo de aplicaciones web, programación, administración de bases de datos y creación de soluciones tecnológicas.
 
-Software Development Technician focused on web development, programming, database management and technology solutions.
-
-Interested in building functional applications, exploring software engineering practices and continuously improving my technical skills.
+Interesado en desarrollar software funcional, explorar nuevas tecnologías y fortalecer continuamente mis habilidades técnicas.
 
 ---
 
-## PROFESSIONAL PROFILE
+## PERFIL PROFESIONAL
 
-- Software Development Technician — Instituto Técnico Ricaldone.
-- Currently pursuing a degree in Marketing and Business at UCA.
-- Interested in Full Stack Development, software engineering and cybersecurity.
-- Passionate about technology, automation and continuous learning.
+- Formación técnica en Desarrollo de Software.
+- Enfoque en desarrollo web Full Stack.
+- Conocimientos en programación y gestión de bases de datos.
+- Interés en ingeniería de software, automatización y ciberseguridad.
+- Comprometido con el aprendizaje continuo y la resolución de problemas.
 
-## TECHNOLOGY STACK
+## TECNOLOGÍAS Y HERRAMIENTAS
 
-### Programming Languages
+### Lenguajes de programación
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=flat-square&logo=javascript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python&logoColor=white)
@@ -25,7 +24,7 @@ Interested in building functional applications, exploring software engineering p
 ![CSharp](https://img.shields.io/badge/C%23-181818?style=flat-square&logo=csharp&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-181818?style=flat-square&logo=kotlin&logoColor=white)
 
-### Web Development
+### Desarrollo web
 
 ![React](https://img.shields.io/badge/React-181818?style=flat-square&logo=react&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-181818?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -34,14 +33,14 @@ Interested in building functional applications, exploring software engineering p
 ![CSS3](https://img.shields.io/badge/CSS3-181818?style=flat-square&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-181818?style=flat-square&logo=bootstrap&logoColor=white)
 
-### Databases
+### Bases de datos
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-181818?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-181818?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181818?style=flat-square&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-181818?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
-### Development Tools & Other Technologies
+### Herramientas y tecnologías complementarias
 
 ![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-181818?style=flat-square&logo=figma&logoColor=white)
@@ -50,7 +49,7 @@ Interested in building functional applications, exploring software engineering p
 ![PowerShell](https://img.shields.io/badge/PowerShell-181818?style=flat-square&logo=powershell&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-181818?style=flat-square&logo=gnubash&logoColor=white)
 
-### Cybersecurity Interests
+### Intereses en ciberseguridad
 
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-181818?style=flat-square&logo=kalilinux&logoColor=white)
 ![Parrot OS](https://img.shields.io/badge/Parrot_OS-181818?style=flat-square&logo=parrotsecurity&logoColor=white)
@@ -61,43 +60,41 @@ Interested in building functional applications, exploring software engineering p
 
 ---
 
-## SELECTED PROJECTS
+## PROYECTOS DESTACADOS
 
-A collection of projects focused on software development, programming and technology.
+Una selección de proyectos orientados al desarrollo de software, programación y soluciones tecnológicas.
 
-Explore my repositories to see my work, technical interests and learning progress.
+Cada repositorio representa una oportunidad para aplicar conocimientos técnicos, experimentar con herramientas y desarrollar soluciones prácticas.
 
-[![Repositories](https://img.shields.io/badge/Explore_My_Repositories-181818?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Niinja504?tab=repositories)
+[![Explorar repositorios](https://img.shields.io/badge/EXPLORAR_REPOSITORIOS-181818?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TU_USUARIO?tab=repositories)
 
 ---
 
-## GITHUB ANALYTICS
+## ESTADÍSTICAS DE GITHUB
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Niinja504&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=9CA3AF&icon_color=FFFFFF&include_all_commits=true" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niinja504&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=9CA3AF" alt="Most Used Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=9CA3AF&icon_color=FFFFFF&include_all_commits=true" alt="Estadísticas de GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=9CA3AF" alt="Lenguajes más utilizados" />
 </p>
 
 ---
 
-## GITHUB TROPHIES
+## RECONOCIMIENTOS DE GITHUB
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Niinja504&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=TU_USUARIO&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6" alt="Reconocimientos de GitHub" />
 </p>
 
 ---
 
-## CONTACT
+## CONTACTO PROFESIONAL
 
-**Luis David Domínguez**
-
-- Email: [luiss44a44@gmail.com](mailto:luiss44a44@gmail.com)
-- GitHub: [github.com/Niinja504](https://github.com/Niinja504)
-- LinkedIn: Add your LinkedIn profile here.
+- **Correo:** [Correo profesional](mailto:TU_CORREO)
+- **GitHub:** [Perfil de GitHub](https://github.com/TU_USUARIO)
+- **LinkedIn:** Añadir enlace profesional si deseas compartirlo.
 
 ---
 
 <p align="center">
-  <sub>SOFTWARE DEVELOPMENT · CONTINUOUS LEARNING · TECHNOLOGY</sub>
+  <sub>DESARROLLO DE SOFTWARE · INNOVACIÓN · APRENDIZAJE CONTINUO</sub>
 </p>
