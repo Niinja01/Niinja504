@@ -79,15 +79,7 @@ Cada repositorio representa una oportunidad para aplicar conocimientos técnicos
 
 ---
 
-## RECONOCIMIENTOS DE GITHUB
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=TU_USUARIO&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6" alt="Reconocimientos de GitHub" />
-</p>
-
----
-
-## CONTACTO PROFESIONAL
+## CONTACTO 
 
 - **Correo:** [Correo profesional](mailto:TU_CORREO)
 - **GitHub:** [Perfil de GitHub](https://github.com/TU_USUARIO)
@@ -96,5 +88,5 @@ Cada repositorio representa una oportunidad para aplicar conocimientos técnicos
 ---
 
 <p align="center">
-  <sub>DESARROLLO DE SOFTWARE · INNOVACIÓN · APRENDIZAJE CONTINUO</sub>
+  <sub>DESARROLLO DE SOFTWARE · INNOVACIÓN</sub>
 </p>
