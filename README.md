@@ -45,6 +45,7 @@ Interesado en desarrollar software funcional, explorar nuevas tecnologías y for
 ![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-181818?style=flat-square&logo=figma&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-181818?style=flat-square&logo=arduino&logoColor=white)
+![Adafruit](https://img.shields.io/badge/Adafruit-181818?style=flat-square&logo=adafruit&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-181818?style=flat-square&logo=raspberrypi&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-181818?style=flat-square&logo=powershell&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-181818?style=flat-square&logo=gnubash&logoColor=white)
