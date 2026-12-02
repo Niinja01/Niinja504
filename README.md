@@ -1,77 +1,103 @@
-## Hi there 👋
+# NIINJA504 | LUIS DAVID DOMÍNGUEZ
 
-<!--
-**Niinja504/Niinja504** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Software Developer | Full Stack Development
 
-Here are some ideas to get you started:
+Software Development Technician focused on web development, programming, database management and technology solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-##
-![Hacking](https://media.giphy.com/media/xTcnSWYZvafyhEACBO/giphy.gif?cid=790b76118cccz44b83l4p0c7t7sdz5ztkd2cdl99x8pvfz55&ep=v1_gifs_search&rid=giphy.gif&ct=g)
-
-## Tecnologías:
-![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
-![HTML](https://img.shields.io/badge/-HTML-333333?style=flat&logo=html5)
-![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-![SQL](https://img.shields.io/badge/-SQL-333333?style=flat&logo=postgresql)
-![Kotlin](https://img.shields.io/badge/-Kotlin-333333?style=flat&logo=kotlin)
-![C++](https://img.shields.io/badge/-C++-333333?style=flat&logo=c%2B%2B)
-![Arduino](https://img.shields.io/badge/-Arduino-333333?style=flat&logo=arduino)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-333333?style=flat&logo=bootstrap)
-![Figma](https://img.shields.io/badge/-Figma-333333?style=flat&logo=figma)
-![VirtualBox](https://img.shields.io/badge/-VirtualBox-333333?style=flat&logo=virtualbox)
-![Tor](https://img.shields.io/badge/-Tor-333333?style=flat&logo=tor-browser)
-![Wireshark](https://img.shields.io/badge/-Wireshark-333333?style=flat&logo=wireshark)
-![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-333333?style=flat&logo=burp-suite)
-![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-333333?style=flat&logo=kalilinux)
-![Parrot OS](https://img.shields.io/badge/-Parrot%20OS-333333?style=flat&logo=parrot)
-![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-333333?style=flat&logo=raspberry-pi)
-![Hack The Box](https://img.shields.io/badge/-Hack%20The%20Box-333333?style=flat&logo=hack-the-box)
-![PowerShell](https://img.shields.io/badge/-PowerShell-333333?style=flat&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/-Bash-333333?style=flat&logo=gnu-bash&logoColor=white)
-![CUDA](https://img.shields.io/badge/-CUDA-333333?style=flat&logo=nvidia&logoColor=white)
+Interested in building functional applications, exploring software engineering practices and continuously improving my technical skills.
 
 ---
 
-## 📊 Estadísticas de GitHub
+## PROFESSIONAL PROFILE
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Niinja504&layout=compact&theme=dark)
+- Software Development Technician — Instituto Técnico Ricaldone.
+- Currently pursuing a degree in Marketing and Business at UCA.
+- Interested in Full Stack Development, software engineering and cybersecurity.
+- Passionate about technology, automation and continuous learning.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Niinja504&show_icons=true&theme=dark)
+## TECHNOLOGY STACK
+
+### Programming Languages
+
+![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=flat-square&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-181818?style=flat-square&logo=cplusplus&logoColor=white)
+![CSharp](https://img.shields.io/badge/C%23-181818?style=flat-square&logo=csharp&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-181818?style=flat-square&logo=kotlin&logoColor=white)
+
+### Web Development
+
+![React](https://img.shields.io/badge/React-181818?style=flat-square&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-181818?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-181818?style=flat-square&logo=express&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-181818?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-181818?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-181818?style=flat-square&logo=bootstrap&logoColor=white)
+
+### Databases
+
+![MongoDB](https://img.shields.io/badge/MongoDB-181818?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-181818?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181818?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-181818?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+
+### Development Tools & Other Technologies
+
+![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-181818?style=flat-square&logo=figma&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-181818?style=flat-square&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-181818?style=flat-square&logo=raspberrypi&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-181818?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-181818?style=flat-square&logo=gnubash&logoColor=white)
+
+### Cybersecurity Interests
+
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-181818?style=flat-square&logo=kalilinux&logoColor=white)
+![Parrot OS](https://img.shields.io/badge/Parrot_OS-181818?style=flat-square&logo=parrotsecurity&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-181818?style=flat-square&logo=wireshark&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-181818?style=flat-square&logo=burpsuite&logoColor=white)
+![Hack The Box](https://img.shields.io/badge/Hack_The_Box-181818?style=flat-square&logo=hackthebox&logoColor=white)
+![Tor](https://img.shields.io/badge/Tor-181818?style=flat-square&logo=torbrowser&logoColor=white)
 
 ---
 
-## 🏆 Trofeos de GitHub
+## SELECTED PROJECTS
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=Niinja504&theme=dark)](https://github.com/ryo-ma/github-profile-trophy)
+A collection of projects focused on software development, programming and technology.
 
----
+Explore my repositories to see my work, technical interests and learning progress.
 
-## 👁️ Contador de visitas
-
-![Visitor Count](https://profile-counter.glitch.me/Niinja504/count.svg)
+[![Repositories](https://img.shields.io/badge/Explore_My_Repositories-181818?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Niinja504?tab=repositories)
 
 ---
 
-## 📫 Cómo contactarme
-- LinkedIn: 
-- Email: 
+## GITHUB ANALYTICS
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Niinja504&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=9CA3AF&icon_color=FFFFFF&include_all_commits=true" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niinja504&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=9CA3AF" alt="Most Used Languages" />
+</p>
 
 ---
 
-⚡ Fun fact: Me encanta la seguridad informática y el hacking ético. Siempre aprendiendo y mejorando.
+## GITHUB TROPHIES
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Niinja504&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub Trophies" />
+</p>
 
 ---
 
-¡Gracias por visitar mi perfil! 🚀
+## CONTACT
+
+**Luis David Domínguez**
+
+- Email: [luiss44a44@gmail.com](mailto:luiss44a44@gmail.com)
+- GitHub: [github.com/Niinja504](https://github.com/Niinja504)
+- LinkedIn: Add your LinkedIn profile here.
+
+---
+
+<p align="center">
+  <sub>SOFTWARE DEVELOPMENT · CONTINUOUS LEARNING · TECHNOLOGY</sub>
+</p>
