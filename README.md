@@ -32,6 +32,7 @@ Interesado en desarrollar software funcional, explorar nuevas tecnologías y for
 ![HTML5](https://img.shields.io/badge/HTML5-181818?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-181818?style=flat-square&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-181818?style=flat-square&logo=bootstrap&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-181818?style=flat-square&logo=wordpress&logoColor=white)
 
 ### Bases de datos
 
